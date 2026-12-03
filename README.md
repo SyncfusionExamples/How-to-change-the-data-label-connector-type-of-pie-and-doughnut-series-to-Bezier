@@ -4,19 +4,21 @@ This article explains how to change the data label connector type of pie and dou
 
 ## Features
 
-* Display data labels in Pie and Doughnut charts.
-* Use Bezier curves for data label connectors.
-* Improve label readability with smooth connector lines.
-* Position labels outside chart segments.
-* Customize data label and connector appearance.
-* Handle chart layouts with multiple data points effectively.
-* Configure connector behavior through chart settings.
-* Create visually enhanced chart presentations.
+- **Bezier connector lines** - Demonstrates how to display data label connector lines using Bezier curves in Pie and Doughnut charts.
+- **Enhanced data label presentation** - Improves the visual appearance of data labels with smooth and aesthetically pleasing connector paths.
+- **Pie Chart customizations** - Applies custom connector line styling to Pie series for better label readability.
+- **Doughnut Chart customizations** - Showcases Bezier connector support for Doughnut series to enhance data visualization.
+- **Improved label clarity** - Helps users associate data labels with their corresponding segments more effectively, especially in crowded charts.
+- **Custom connector configuration** - Demonstrates configuring connector line types and appearance to meet specific design requirements.
+- **Modern Chart visualization** - Creates a polished and professional look compared to traditional straight-line connectors.
+- **Better handling of dense data points** - Reduces visual clutter when displaying multiple labels around chart segments.
+- **Syncfusion Chart integration** - Showcases data label connector customization capabilities available in the Syncfusion Blazor Chart component.
+- **Dashboard and reporting scenario** - Provides a practical solution for business dashboards, analytical reports, and presentations that require clear and visually appealing Pie and Doughnut chart labels.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -29,25 +31,29 @@ This article explains how to change the data label connector type of pie and dou
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `ConnectorType.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd How-to-change-the-data-label-connector-type-of-pie-and-doughnut-series-to-Bezier
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-**Changing data label connector type in Blazor Accumulation Chart**
+## Changing data label connector type in Blazor Accumulation Chart
 
 You can change the data marker's connector line type of pie and doughnut series to Bezier using the [Type ](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartConnector.html#Syncfusion_Blazor_Charts_AccumulationChartConnector_Type)property of pie and doughnut series when the data label is placed [Outside](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationLabelPosition.html#Syncfusion_Blazor_Charts_AccumulationLabelPosition_Outside).
 
-The following code snippet and screenshot illustrates this.
-
-**Home.razor**
+## Code example
 
 ```cshtml
 
@@ -95,7 +101,7 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![Data label connector type in accumulation chart](/connector-type.png)
 
-**Conclusion**
+## Conclusion
 
 We hope you enjoyed learning how to change connector type in accumulation chart of Blazor Chart component.
 
